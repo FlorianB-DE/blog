@@ -11,7 +11,7 @@ tags:
 
 ## The Beginning
 
-In 2020, some friends ([@bautim](https://github.com/bautim) and [@melvinmotion](https://www.instagram.com/melvinmotion/)) and I decided to take on a challenge: building a game completely from scratch using **Java** and the respective **standard library only**. 
+In 2020, some friends ([@bautim](https://github.com/bautim) and [@postersbymelvin](https://www.instagram.com/postersbymelvin/)) and I decided to take on a challenge: building a game completely from scratch using **Java** and the respective **standard library only**. 
 The idea was to learn by doing, to gain hands-on experience with the foundations of game engines and mechanics, and to push our programming and design skills forward.
 
 ## What We Built
@@ -48,7 +48,7 @@ Changing the metadata file for the items, the texture is easily swapable and col
 
 This project was a team effort:  
 - **Tim Bauer** ([@bautim](https://github.com/bautim)) contributed the A\* algorithm and gameplay improvements.  
-- **Melvin Lannatewitz** ([MelvinMotion](https://www.instagram.com/melvinmotion/)) designed and drew the sprites that brought our world to life.  
+- **Melvin Lannatewitz** ([postersbymelvin](https://www.instagram.com/postersbymelvin/)) designed and drew the sprites that brought our world to life.  
 
 Working together, we not only improved as individual developers but also learned a lot about teamwork, version control, and project planning.
 
